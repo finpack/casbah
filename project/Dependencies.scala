@@ -45,7 +45,7 @@ object Dependencies {
 
   def scalaStyle(scalaVersion: String) =
     scalaVersion match {
-      case "2.10.5" =>  Seq("org.scalastyle" %% "scalastyle" % "0.4.0"  % "test")
+      case "2.10.5" =>  Seq("org.scalastyle" %% "scalastyle" % "0.9.0"  % "test")
       case _   => Seq()
     }
 }
