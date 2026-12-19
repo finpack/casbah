@@ -29,7 +29,7 @@ object Dependencies {
 
   def scalatest(scalaVersion: String) =
     scalaVersion match {
-      case _ => "org.scalatest" %% "scalatest" % "3.0.0"  % "test"
+      case _ => "org.scalatest" %% "scalatest" % "3.2.20"  % "test"
     }
 
   def specs2(scalaVersion: String) =
