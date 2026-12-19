@@ -24,7 +24,7 @@ object Dependencies {
 
   def scalatime(scalaVersion: String) =
     scalaVersion match {
-      case _ => "com.github.nscala-time" %% "nscala-time" % "2.14.0"
+      case _ => "com.github.nscala-time" %% "nscala-time" % "2.34.0"
     }
 
   def scalatest(scalaVersion: String) =
