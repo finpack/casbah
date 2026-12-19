@@ -20,7 +20,7 @@ object Dependencies {
   val mongoJavaDriver  = "org.mongodb" % "mongo-java-driver" % "3.2.2"
   val slf4j            = "org.slf4j" % "slf4j-api" % "1.6.0"
   val junit            = "junit" % "junit" % "4.10" % "test"
-  val slf4jJCL         = "org.slf4j" % "slf4j-jcl" % "1.6.0" % "test"
+  val slf4jJCL         = "org.slf4j" % "slf4j-jcl" % "1.7.36" % "test"
 
   def scalatime(scalaVersion: String) =
     scalaVersion match {
