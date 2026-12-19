@@ -40,7 +40,7 @@ object Dependencies {
     }
 
   def specs2Mock(scalaVersion: String) = {
-    Seq("org.specs2" %% s"specs2-mock" % "3.8.6" % "test")
+    Seq("org.specs2" %% s"specs2-mock" % "4.10.6" % "test")
   }
 
   def scalaStyle(scalaVersion: String) =
